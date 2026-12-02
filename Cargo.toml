@@ -29,6 +29,6 @@ crate-type = ["cdylib", "staticlib"]
 # which lives in `.cargo/config.toml` and is not committed.
 qualia-minigames-core = "=0.4.0"
 thiserror = "2.0.21"
-uniffi = "0.32.2"
+uniffi = "0.33.0"
 
 [dev-dependencies]
